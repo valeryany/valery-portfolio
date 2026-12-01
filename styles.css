@@ -17,3 +17,57 @@ section[id]{scroll-margin-top:96px}
 .role-detail strong { display:block; color: var(--text, #e8e9e7); font-size:.91rem; font-weight:700; }
 .role-detail p { margin:.35rem 0 0; color:var(--muted, #a4aaa7); line-height:1.7; font-size:.9rem; }
 .hero-project-link{display:inline-block;margin-top:18px}
+
+/* Career section: consistent typography and scannable role details */
+.timeline-item .timeline-content { min-width: 0; }
+.timeline-item .timeline-content > p:not(.company) { font-size: 12px; line-height: 1.75; color: #aab4ae; margin: 0 0 16px; }
+.timeline-item .timeline-content > .role-summary { color: #c2cbc5; font-size: 12px; margin-bottom: 18px; }
+.experience-group { margin: 18px 0 0; }
+.experience-group h4, .role-detail h4 { margin: 0 0 8px; color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .025em; }
+.experience-group ul, .role-detail ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.experience-group li, .role-detail li { position: relative; padding-left: 14px; color: #aab4ae; font-size: 11px; line-height: 1.75; }
+.experience-group li::before, .role-detail li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
+.role-detail { margin-top: 19px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.07); }
+.role-detail h4 { color: #e4e9e4; font-size: 12px; }
+.role-detail h4 span { color: #8f9b93; font: 10px var(--mono); margin-left: 6px; }
+@media(max-width:640px) {
+  .timeline-item .timeline-content > p:not(.company), .experience-group li, .role-detail li { font-size: 11px; }
+  .experience-group { margin-top: 16px; }
+  .role-detail { margin-top: 17px; }
+}
+
+
+/* V6: experiencia profesional clara, escaneable y con jerarquia tipografica consistente */
+.timeline-item .timeline-content > .role-summary,
+.timeline-item .timeline-content > p:not(.company) {
+  color: #b8c1bb;
+  font-size: 13px;
+  line-height: 1.75;
+  font-weight: 400;
+  margin: 0 0 14px;
+}
+.experience-group { margin: 20px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.075); }
+.experience-group h4, .role-detail h4 {
+  margin: 0 0 9px; color: var(--accent); font-size: 12px;
+  line-height: 1.45; font-weight: 700; letter-spacing: .015em;
+}
+.experience-group ul, .role-detail ul {
+  list-style: none; padding: 0; margin: 0; display: grid; gap: 10px;
+}
+.experience-group li, .role-detail li {
+  position: relative; padding-left: 15px; color: #b8c1bb;
+  font-size: 13px; line-height: 1.72; font-weight: 400;
+}
+.experience-group li::before, .role-detail li::before {
+  content: "—"; position: absolute; left: 0; color: var(--accent);
+}
+.role-detail { margin-top: 19px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.075); }
+.role-detail h4 { color: #e4e9e4; font-size: 12px; }
+.role-detail h4 span { color: #8f9b93; font: 10px var(--mono); margin-left: 6px; }
+@media(max-width:640px) {
+  .timeline-item .timeline-content > .role-summary,
+  .timeline-item .timeline-content > p:not(.company),
+  .experience-group li, .role-detail li { font-size: 12px; line-height: 1.7; }
+  .experience-group h4, .role-detail h4 { font-size: 11px; }
+  .experience-group { margin-top: 16px; padding-top: 12px; }
+}
