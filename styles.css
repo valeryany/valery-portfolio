@@ -37,37 +37,13 @@ section[id]{scroll-margin-top:96px}
 }
 
 
-/* V6: experiencia profesional clara, escaneable y con jerarquia tipografica consistente */
-.timeline-item .timeline-content > .role-summary,
-.timeline-item .timeline-content > p:not(.company) {
-  color: #b8c1bb;
-  font-size: 13px;
-  line-height: 1.75;
-  font-weight: 400;
-  margin: 0 0 14px;
-}
-.experience-group { margin: 20px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.075); }
-.experience-group h4, .role-detail h4 {
-  margin: 0 0 9px; color: var(--accent); font-size: 12px;
-  line-height: 1.45; font-weight: 700; letter-spacing: .015em;
-}
-.experience-group ul, .role-detail ul {
-  list-style: none; padding: 0; margin: 0; display: grid; gap: 10px;
-}
-.experience-group li, .role-detail li {
-  position: relative; padding-left: 15px; color: #b8c1bb;
-  font-size: 13px; line-height: 1.72; font-weight: 400;
-}
-.experience-group li::before, .role-detail li::before {
-  content: "—"; position: absolute; left: 0; color: var(--accent);
-}
-.role-detail { margin-top: 19px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.075); }
-.role-detail h4 { color: #e4e9e4; font-size: 12px; }
-.role-detail h4 span { color: #8f9b93; font: 10px var(--mono); margin-left: 6px; }
-@media(max-width:640px) {
-  .timeline-item .timeline-content > .role-summary,
-  .timeline-item .timeline-content > p:not(.company),
-  .experience-group li, .role-detail li { font-size: 12px; line-height: 1.7; }
-  .experience-group h4, .role-detail h4 { font-size: 11px; }
-  .experience-group { margin-top: 16px; padding-top: 12px; }
-}
+/* Alcance transversal: capacidades y evidencia separadas */
+.impact-pillars{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3b4445;border-left:1px solid #3b4445;margin-top:34px}
+.impact-pillar{padding:22px 20px 24px;border-right:1px solid #3b4445;border-bottom:1px solid #3b4445;min-height:220px}
+.impact-pillar>span,.impact-proof-label{font:9px var(--mono);letter-spacing:.12em;color:var(--accent)}
+.impact-pillar h3{font-size:17px;line-height:1.3;letter-spacing:-.025em;margin:25px 0 10px}
+.impact-pillar p{font-size:11px;line-height:1.8;color:#aeb7b3;margin:0}
+.impact-proof-label{margin-top:38px;padding-bottom:13px;border-bottom:1px solid #3b4445}
+.impact-stats{margin-top:0}
+@media(max-width:900px){.impact-pillars{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.impact-pillars{grid-template-columns:1fr}.impact-pillar{min-height:0;padding:20px}.impact-pillar h3{margin:16px 0 8px}.impact-proof-label{margin-top:28px}}
